@@ -1,0 +1,73 @@
+.usm-item-12 {
+	background-color:#2d20e8;
+}
+.usm-icon-12 {
+	color: #ffffff;	
+}
+.usm-item-12 span {
+	color:#ffffff;
+}
+.usm-item-12:hover {background:#2d20e8;}
+.usm-item-12:hover .sm-icon {background:#2d20e8; border-radius:inherit;}
+.usm-item-12:hover:before {background-color:#2d20e8;}
+.extended-12 {background:#2d20e8;}
+.extended-12 .sm-icon {background:#2d20e8; border-radius:inherit;}
+@media screen and (max-width: 480px) {
+.usm-item-12:active {background:#2d20e8;}
+.usm-item-12:active .sm-icon {background:#2d20e8; border-radius:inherit;}
+.usm-item-12:active:before {background-color:#2d20e8;}
+}.usm-item-11 {
+	background-color:#ffa500;
+}
+.usm-icon-11 {
+	color: #ffffff;	
+}
+.usm-item-11 span {
+	color:#f9f9f9;
+}
+.usm-item-11:hover {background:#ffa500;}
+.usm-item-11:hover .sm-icon {background:#ffa500; border-radius:inherit;}
+.usm-item-11:hover:before {background-color:#ffa500;}
+.extended-11 {background:#ffa500;}
+.extended-11 .sm-icon {background:#ffa500; border-radius:inherit;}
+@media screen and (max-width: 480px) {
+.usm-item-11:active {background:#ffa500;}
+.usm-item-11:active .sm-icon {background:#ffa500; border-radius:inherit;}
+.usm-item-11:active:before {background-color:#ffa500;}
+}.usm-item-8 {
+	background-color:#727272;
+}
+.usm-icon-8 {
+	color: #1c1c1c;	
+}
+.usm-item-8 span {
+	color:#f2f2f2;
+}
+.usm-item-8:hover {background:#5bd604;}
+.usm-item-8:hover .sm-icon {background:#5bd604; border-radius:inherit;}
+.usm-item-8:hover:before {background-color:#5bd604;}
+.extended-8 {background:#5bd604;}
+.extended-8 .sm-icon {background:#5bd604; border-radius:inherit;}
+@media screen and (max-width: 480px) {
+.usm-item-8:active {background:#5bd604;}
+.usm-item-8:active .sm-icon {background:#5bd604; border-radius:inherit;}
+.usm-item-8:active:before {background-color:#5bd604;}
+}.usm-item-13 {
+	background-color:#00494F;
+}
+.usm-icon-13 {
+	color: #ffffff;	
+}
+.usm-item-13 span {
+	color:#ffffff;
+}
+.usm-item-13:hover {background:#80B719;}
+.usm-item-13:hover .sm-icon {background:#80B719; border-radius:inherit;}
+.usm-item-13:hover:before {background-color:#80B719;}
+.extended-13 {background:#80B719;}
+.extended-13 .sm-icon {background:#80B719; border-radius:inherit;}
+@media screen and (max-width: 480px) {
+.usm-item-13:active {background:#80B719;}
+.usm-item-13:active .sm-icon {background:#80B719; border-radius:inherit;}
+.usm-item-13:active:before {background-color:#80B719;}
+}

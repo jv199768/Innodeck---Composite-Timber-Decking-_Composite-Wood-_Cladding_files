@@ -1,0 +1,22 @@
+jQuery(document).ready(function($) {
+if($(".wp-side-menu-item-r").length>0) {
+  var hsidemenu = $(".wp-side-menu-item-r").outerHeight();
+}
+else {
+  var hsidemenu = $(".wp-side-menu-item-l").outerHeight(); 
+    }
+var lsidemenul = $(".wp-side-menu-item-l").length;
+var lsidemenur = $(".wp-side-menu-item-r").length;
+$('.wp-side-menu-l').css({"margin-top": '-'+(hsidemenu*lsidemenul)/2+'px'});
+$('.wp-side-menu-r').css({"margin-top": '-'+(hsidemenu*lsidemenur)/2+'px'});
+topsidemenul = 0;
+for(i=1;i<=lsidemenul;i++){
+$( ".wp-side-menu-item-l:nth-child("+i+")" ).css( {"top": topsidemenul+'px'} );
+topsidemenul = topsidemenul+hsidemenu*1+1;
+}
+topsidemenur = 0;
+for(i=1;i<=lsidemenur;i++){
+$( ".wp-side-menu-item-r:nth-child("+i+")" ).css( {"top": topsidemenur+'px'} );
+topsidemenur = topsidemenur+hsidemenu*1+1;
+}
+});

@@ -1,0 +1,28 @@
+.wp-side-menu-item-r {
+	width:190px;	
+	right:-141px;
+	border:0px solid rgba(198,198,198,0.98);
+	border-radius:0px 0 0 0px;
+	border-right: none;
+}
+.wp-side-menu-item-l {
+	width:190px;	
+	left:-141px;
+	border:0px solid rgba(198,198,198,0.98);
+	border-radius:0 0px 0px 0;
+	border-left: none;	
+}
+.sm-icon{
+	width:50px;
+	font-size:26px !important;
+	line-height: 50px;
+}
+.sm-icon-img{
+	width:50px;
+	font-size:26px !important;
+	line-height: 50px;	
+}
+@media screen and (max-width: 480px) { 
+.wp-side-menu-r {display:none;}
+.wp-side-menu-l {display:none;}
+}
